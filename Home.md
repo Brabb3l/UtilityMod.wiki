@@ -28,7 +28,7 @@ It speeds up/slows down everything (movement, factory, etc.)
 The default dilation is 1.  
 Note: A dilation over 10 is not recommended
 
-#### `/creative`  (CC TT)
+#### `/creative`  (HC TT)
 You can build what you want without having to collect resources.  
 Including unlimited item/equipment crafting.  
 
