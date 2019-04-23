@@ -2,11 +2,13 @@
 
 ## Commands
 
-**CC: Compatible as client in multiplayer**  
-**SC: Semi-compatible as client in multiplayer**  
-**NC: Not compatible as client in multiplayer**  
-**HC: Host must activate it**  
-**TT: Toggleable command**  
+**To execute a command, type it into the in-game chat.**
+
+**CC**: Compatible as client in multiplayer  
+**SC**: Semi-compatible as client in multiplayer  
+**NC**: Not compatible as client in multiplayer  
+**HC**: Host must activate it  
+**TT**: Toggleable command  
 
 #### `/help`  (CC)
 It shows a list of commands.  
