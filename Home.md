@@ -13,20 +13,29 @@
 #### `/help`  (CC)
 It shows a list of commands.  
 
-#### `/fly`  (CC TT)
+#### `/fly <speed/mode/damping>`  (CC)
 It will give you the ability to fly.  
 
-#### `/flyspeed <speed>` (CC)
+##### `/fly`  (CC TT)
+Toggles the fly mode
+
+##### `/fly speed <speed>`  (CC)
 Sets the fly speed.  
-The default speed is 1.   
+The default speed is 1. 
+
+##### `/fly mode <normal/smooth>`  (CC)
+Sets the fly mode.  
+`normal`: no movement modifications  
+`smooth`: lerps movement vector  
+The default mode is normal.  
+
+##### `/fly damping <damping>`  (CC)
+Sets the damping amount. (Only for the smooth fly mode)  
+The higher the value the faster the player is slowed down.  
+The default amount is 6.0.  
 
 #### `/god`  (NC TT)
 You will take no more damage.  
-
-#### `/settimedilation <dilation>`  (SC)
-It speeds up/slows down everything (movement, factory, etc.)  
-The default dilation is 1.  
-Note: A dilation over 10 is not recommended
 
 #### `/creative`  (HC TT)
 You can build what you want without having to collect resources.  
@@ -80,3 +89,16 @@ It empties your inventory.
 #### `/give <itemname> <amount>`  (NC)
 Adds the specified item to your inventory.
 Note: append `_C` to the itemname e.g. IronRod_C
+
+## Configuration
+
+#### Fly.Controls
+Key bindings for the fly mode  
+#### Fly.Settings
+`BaseSpeed`: Base speed for the fly mode (100 = ~1m/sec)  
+`Smooth`: Whether the default mode should be smooth  
+`SpeedModeMultiplier`: Speed multiplier for the speed mode  
+`UseDeltaTime`: Whether the movement should be dependent on the fps. (deltatime = 1/fps)  
+`VelocityDamping`: Default value for /fly damping
+#### Other
+`FixedFrameRate`: Used for fps dependent features
